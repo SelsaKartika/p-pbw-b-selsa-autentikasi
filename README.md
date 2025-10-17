@@ -24,5 +24,7 @@ Proyek ini membantu pemula memahami konsep seperti **routing**, **view (Blade)**
 
 ---
 
-## 📂 Struktur Folder Proyek
+## 📂 Hasil
+<img width="1920" height="1080" alt="Screenshot (235)" src="https://github.com/user-attachments/assets/622d910d-1255-468f-bae3-76811c982a53" />
+
 
